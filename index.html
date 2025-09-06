@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr. Prithvijit Chakraborty — Academic Portfolio</title>
+  <meta name="description" content="Academic portfolio of Dr. Prithvijit Chakraborty: clinician–scientist in neuroimaging & interventional neuroradiology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d12; --card:#121622; --muted:#97a2b0; --fg:#e8ecf4; --acc:#5ad2ff; --acc2:#9dff90; --border:#1e2636;
+      --radius:18px; --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:linear-gradient(180deg,#0b0d12 0%, #0b0d12 60%, #0f1320 100%) fixed;color:var(--fg)}
+    a{color:var(--acc);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(10px);background:rgba(12,14,20,.6);border-bottom:1px solid var(--border);z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--acc),#686bff);box-shadow: var(--shadow)}
+    .nav a{color:var(--fg);opacity:.9;margin-left:18px}
+    .btn{display:inline-block;border:1px solid var(--acc);padding:10px 14px;border-radius:999px}
+    .grid{display:grid;gap:22px}
+    .card{background:linear-gradient(180deg,#111522, #0f1420);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+    h2{font-size:28px;margin:0 0 8px}
+    .list{display:grid;gap:10px}
+    section{margin:42px 0}
+    footer{padding:32px 0;color:var(--muted);border-top:1px dashed var(--border);margin-top:40px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <strong>Dr. Prithvijit Chakraborty</strong>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#current" class="btn">Current Affairs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="current">
+      <div class="card">
+        <h2>Current Affairs — Essential Journals & Societies</h2>
+        <ul class="list">
+          <li><a href="https://jnis.bmj.com/" target="_blank">Journal of NeuroInterventional Surgery (JNIS)</a></li>
+          <li><a href="https://journals.sagepub.com/home/ine" target="_blank">Interventional Neuroradiology (INR)</a></li>
+          <li><a href="https://www.ajnr.org/" target="_blank">American Journal of Neuroradiology (AJNR)</a></li>
+          <li><a href="https://www.asnr.org/" target="_blank">American Society of Neuroradiology (ASNR)</a></li>
+          <li><a href="https://www.myesr.org/" target="_blank">European Society of Radiology (ESR)</a></li>
+          <li><a href="https://www.esnr.org/" target="_blank">European Society of Neuroradiology (ESNR)</a></li>
+          <li><a href="https://aspnr.org/" target="_blank">American Society of Pediatric Neuroradiology (ASPNR)</a></li>
+          <li><a href="https://www.spinacademics.org/" target="_blank">Society of Pediatric Neuroimaging (SPIN)</a></li>
+          <li><a href="https://wfitn.org/" target="_blank">World Federation of Interventional and Therapeutic Neuroradiology (WFITN)</a></li>
+          <li><a href="https://www.neuroimaging.theclinics.com/" target="_blank">Neuroimaging Clinics of North America</a></li>
+          <li><a href="https://onlinelibrary.wiley.com/journal/15222586" target="_blank">Journal of Magnetic Resonance Imaging (JMRI)</a></li>
+          <li><a href="https://www.ismrm.org/" target="_blank">International Society for Magnetic Resonance in Medicine (ISMRM)</a></li>
+          <li><a href="https://www.ijri.org/" target="_blank">Indian Journal of Radiology and Imaging (IJRI)</a></li>
+          <li><a href="https://www.neurology.org/" target="_blank">Neurology (AAN)</a></li>
+          <li><a href="https://journals.lww.com/neur/pages/default.aspx" target="_blank">Neurology India</a></li>
+          <li><a href="https://www.isvirindia.org/" target="_blank">Indian Society of Vascular & Interventional Radiology (ISVIR)</a></li>
+          <li><a href="https://isnr.in/" target="_blank">Indian Society of Neuroradiology (ISNR)</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Dr. Prithvijit Chakraborty • Built for GitHub Pages
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
